@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Mea_Culpa } from "next/font/google";
 import "./globals.css";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -11,6 +12,18 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
+
+// const fleurDeLeah = Fleur_De_Leah({
+//   subsets: ["latin"],
+//   weight: "400",
+//   variable: "--font-fleur-de-leah-regular",
+// })
+const meaculparegular = Mea_Culpa({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-mea-culpa",
+});
+
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -25,7 +38,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${meaculparegular.variable} antialiased`}
       >
         {children}
       </body>
